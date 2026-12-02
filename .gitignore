@@ -1,0 +1,8 @@
+*.xlsx
+.idea
+*.log
+/vendor/
+.DS_Store
+*.db
+services/.DS_Store
+
